@@ -13,11 +13,19 @@ IO, CPU, Network의 정보를 통합해서 모니터링 할 수 있고, plugin�
 ### pidstat
 pid 에 대한 CPU, 메모리, 디스크 사용량 출력
 * pidstat [옵션] -p [프로세스 아이디]
+
 옵션 | 내용
 -- | --
 -l | CPU 사용량 확인
 -r | 메모리 사용량 확인
 -d | 디스크 사용량 확인
+
+
+### top
+* top -d 10
+  * update 주기가 default로 3s이고, -d 옵션으로 update 주기를 변경 가능하다.
+* top -p [프로세스 아이디]
+  * 해당 프로세스의 performace 정보 확인
 
 
 ### stat filename
