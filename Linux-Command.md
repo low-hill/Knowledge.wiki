@@ -4,7 +4,20 @@ IO, CPU, Network의 정보를 통합해서 모니터링 할 수 있고, plugin�
 * `sudo dstat`
   * CPU, disk, network, paging, system 정보를 갱신하면서 표시
 * plugin 사용하기
+  * 전체 플러그인 목록 확인
+    * sudo dstat --list
+  * 위 명령에서 표시되는 plugin을 사용하려면 dash를 2개 사용해서 plugin이름을 지정하면 된다.
+    * sudo dstat -c --top-cpu
 
+
+### pidstat
+pid 에 대한 CPU, 메모리, 디스크 사용량 출력
+* pidstat [옵션] -p [프로세스 아이디]
+옵션 | 내용
+-- | --
+-l | CPU 사용량 확인
+-r | 메모리 사용량 확인
+-d | 디스크 사용량 확인
 
 
 ### stat filename
