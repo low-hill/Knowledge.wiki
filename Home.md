@@ -1,3 +1,4 @@
 * DB
 * Linux
 * Mybatis
+* nginx
