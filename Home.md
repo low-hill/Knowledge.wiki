@@ -2,3 +2,4 @@
 * Linux
 * Mybatis
 * nginx
+* Redis
