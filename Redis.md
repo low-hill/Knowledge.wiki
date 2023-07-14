@@ -14,3 +14,20 @@
      * LRU: 최근에 방문한 데이터는 남기고 가장 오래된 데이터부터 삭제
        * allkeys-lru : 모든 키를 대상으로 LRU 알고리즘을 적용하여 키를 삭제
        * volatile-lru : EXPIRE SET 안에 있는 키를 대상으로 LRU 알고리즘을 적용하여 키를 삭제
+     * LFU: 사용 빈도수가 가장 적은 데이터부터 삭제, 최근에 사용된 데이터라도 자주 사용되지 않는다면 제거 대상이
+       * allkeys-lfu : 모든 키를 대상으로 LFU 알고리즘을 적용하여 키를 삭제
+       * volatile-lfu : EXPIRE SET 안에 있는 키를 대상으로 LFU 알고리즘을 적용하여 키를 삭제
+     * volatile-ttl: EXPIRE SET 안에 있는 키를 대상으로 TTL이 짧은 데이터부터 삭제
+     * Random
+       * allkeys-random : 모든 키를 대상으로 무작위로 데이터를 삭제
+       * volatile-random : EXPIRE SET 안에 있는 키를 대상으로 무작위로 데이터를 삭제
+   
+### memory 사용량 줄이기
+* bigkey
+   * bigkey는 과도한 메모리 사용외에도 성능에도 큰 영향을 미친다. Redis는 단일 스레드로 요청을 처리하기 때문에 bigkey 저장/삭제 시 메모리 할당/해제에 시간이 많이 소모되어 latency가 증가되고, read 시 네트워크 데이터 전송에 더 많은 시간 할애로 뒤 작업이 대기가 발생할 수 있어 성능이 떨어지게 된다.
+   * bigkey를 저장 할 필요가 있을 때 bigkey를 여러개로 나눠서 분할 저장 한다.
+* lazy-free 설정
+   * Redis내에 데이터가 Max 메모리에 도달할 경우 메모리 관리 알고리즘을 통해 여러개의 키 삭제가 이루어지는데, 이때 성능 지연 문제가 발생할 수 있다. LazyFree를 설정함으로써 LAZYFREE thread가 background로 동작하여 키를 제거하기 때문에 응답속도가 빨라진다.
+   * LazyFree는 redis.conf에서 설정할 수 있으며 yes로 설정하게 될 경우 
+
+
