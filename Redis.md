@@ -28,6 +28,6 @@
    * bigkey를 저장 할 필요가 있을 때 bigkey를 여러개로 나눠서 분할 저장 한다.
 * lazy-free 설정
    * Redis내에 데이터가 Max 메모리에 도달할 경우 메모리 관리 알고리즘을 통해 여러개의 키 삭제가 이루어지는데, 이때 성능 지연 문제가 발생할 수 있다. LazyFree를 설정함으로써 LAZYFREE thread가 background로 동작하여 키를 제거하기 때문에 응답속도가 빨라진다.
-   * LazyFree는 redis.conf에서 설정할 수 있으며 yes로 설정하게 될 경우 
+   * LazyFree는 redis.conf에서 설정
 
 
