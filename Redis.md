@@ -22,12 +22,19 @@
        * allkeys-random : 모든 키를 대상으로 무작위로 데이터를 삭제
        * volatile-random : EXPIRE SET 안에 있는 키를 대상으로 무작위로 데이터를 삭제
    
-### memory 사용량 줄이기
+### 성능
 * bigkey
    * bigkey는 과도한 메모리 사용외에도 성능에도 큰 영향을 미친다. Redis는 단일 스레드로 요청을 처리하기 때문에 bigkey 저장/삭제 시 메모리 할당/해제에 시간이 많이 소모되어 latency가 증가되고, read 시 네트워크 데이터 전송에 더 많은 시간 할애로 뒤 작업이 대기가 발생할 수 있어 성능이 떨어지게 된다.
    * bigkey를 저장 할 필요가 있을 때 bigkey를 여러개로 나눠서 분할 저장 한다.
 * lazy-free 설정
    * Redis내에 데이터가 Max 메모리에 도달할 경우 메모리 관리 알고리즘을 통해 여러개의 키 삭제가 이루어지는데, 이때 성능 지연 문제가 발생할 수 있다. LazyFree를 설정함으로써 LAZYFREE thread가 background로 동작하여 키를 제거하기 때문에 응답속도가 빨라진다.
    * LazyFree는 redis.conf에서 설정
+* O(N) 관련 명령어는 주의!!
+   * 대표적인 O(N) 명령어
+      * KEYS
+      * FLUSHALL, FLUSHDB
+      * Get All Collections, Delete Collections
+   * Redis는 싱글스레드로 동작하기 때문에 keys와 같은 명령어를 O(n)시간 동안 수행하면서 lock이 걸린다면 멈춰버리거나 데이터가 많으면 전송시 지연이 발생할 수 있다.
+   * List/Hash/Set/ZSet 조회 시 우선 (LLEN/HLEN/SCARD/ZCARD)로 길이를 조회해야 하고, 갯수가 많으면 (LRANGE, HSCAN, SSCAN, ZSCAN)으로 범위를 지정하여 조회한다.
 
 
