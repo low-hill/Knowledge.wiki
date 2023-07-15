@@ -2,4 +2,4 @@
 * Linux
 * Mybatis
 * nginx
-* Redis
+* [Redis](https://github.com/low-hill/Knowledge/wiki/Redis)
