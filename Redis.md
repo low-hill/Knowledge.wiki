@@ -36,5 +36,7 @@
       * Get All Collections, Delete Collections
    * Redis는 싱글스레드로 동작하기 때문에 keys와 같은 명령어를 O(n)시간 동안 수행하면서 lock이 걸린다면 멈춰버리거나 데이터가 많으면 전송시 지연이 발생할 수 있다.
    * List/Hash/Set/ZSet 조회 시 우선 (LLEN/HLEN/SCARD/ZCARD)로 길이를 조회해야 하고, 갯수가 많으면 (LRANGE, HSCAN, SSCAN, ZSCAN)으로 범위를 지정하여 조회한다.
-
+* 동시에 다수개 키 조회
+   * 여러개 키를 한번에 조회 시  loop를 통한 GET작업은 네트워크 IO cost가 많이 든다. 해당 상황에는 아래와 같이 처리해야 한다.
+   * String/Hash 타입은 GET/SET 대신 MGET/MSET을 사용, HGET/HSET 대신 HMGET/HMSET을 사용해야 한다. 기타 타입은 Pipeline을 사용해야 한다.
 
