@@ -20,5 +20,15 @@ net.core.netdev_max_backlog = 100000
 * 하위 값을 /etc/sysctl.conf or /etc/sysctl.d/<config>.conf에 추가하고 sysctl -p로 적용한다.
 `net.ipv4.ip_local_port_range=1024 65535`
 
+## JVM
+### GC
+최상의 성능을 위해 G1GC(Garbage First Garbage Collector) 또는 Z Garbage Collector와 같은 최신 Garbage Collector를 선택 한다.
+### memory
+heap 및 non-heap 충분한 사용 가능 메모리를 확보해야 다. 
+* Xmx: 최대 heap 크기 
+* Xms: 초기 heap 크기 
+* XX 플래그를 사용하여 사용 중인 JRE 버전에 따라 PermSize 또는 메타스페이스Size를 설정
+
 Reference
 * https://medium.com/@pawilon/tuning-your-linux-kernel-and-haproxy-instance-for-high-loads-1a2105ea553e
+* https://www.eginnovations.com/blog/tomcat-performance-tuning/
