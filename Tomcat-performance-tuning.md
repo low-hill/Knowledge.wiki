@@ -16,6 +16,13 @@ net.core.somaxconn = 100000
 net.core.netdev_max_backlog = 100000
 ```
 
+파라미터 | 설명
+-- | --
+net.ipv4.tcp_max_syn_backlog | 클라이언트가 아직 ACK 응답을 보내지 않은 half-open(SYNC_RECV상태) connection이 queue에 있는 갯수, 대기열이 가득 차면 클라이언트가 연결할 수 없기 때문에 대상 포트가 닫힌 것처럼 연결 거부 오류가 발생
+net.core.somaxconn | accept되기를 기다리는 ESTABLISHED 상태의 소켓을 위한 queue
+net.core.netdev_max_backlog | 네트워크 장치별로 커널이 처리하도록 쌓아두는 queue
+
+
 ### TCP port range
 * 하위 값을 /etc/sysctl.conf or /etc/sysctl.d/<config>.conf에 추가하고 sysctl -p로 적용한다.
 `net.ipv4.ip_local_port_range=1024 65535`
@@ -32,3 +39,5 @@ heap 및 non-heap 충분한 사용 가능 메모리를 확보해야 다.
 Reference
 * https://medium.com/@pawilon/tuning-your-linux-kernel-and-haproxy-instance-for-high-loads-1a2105ea553e
 * https://www.eginnovations.com/blog/tomcat-performance-tuning/
+* https://brunch.co.kr/@growthminder/23
+* https://meetup.nhncloud.com/posts/55
