@@ -9,4 +9,5 @@ BitMap은 값 범위가 작을 때 적합하고 값 범위가 너무 크면 BitM
 
 ### BloomFilter
 BloomFilter는 어떤 값이 집합에 속해 있는지 여부를 신속하게 검색하는 데 사용되는 자료 구조이다. 기본 원리는 여러 해시 함수를 사용하여 여러 비트로 매핑하고 이를 1로 설정하는 것이다. 저장된 데이터에 비트가 모두 1로 설정되어 있으면 값이 요소에 존재할 수 있다. BloomFilter는 값이 존재하지 않는지 정확하게 판단할 수 있지만 hash collision으로 값이 존재 할 수 도 있다고 판단할 수 있다.(없는 값을 있다고 판단 될 수 있음)
-![image](https://github.com/low-hill/Knowledge/assets/6086626/bf156da0-0efb-411e-b70b-8172b6710ef4)
+![image](https://github.com/low-hill/Knowledge/assets/6086626/5b07fb3b-9944-4617-80c2-575dc0c315ed)
+
