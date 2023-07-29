@@ -41,7 +41,7 @@ public class BloomFilterExample {
 
 ```
 [참고](https://blog.csdn.net/songmulin/article/details/130814507)
-#### 적용 케이스
+#### 적용 사례
 * 웹 크롤러: BloomFilter를 사용하여 이미 크롤링된 웹 페이지를 필터링하여 중복 및 리소스 낭비를 방지.
 * 분산 시스템: BloomFilter를 사용하여 분산 캐시에 요소가 있는지 여부를 확인하여 모든 노드에서의 검색을 방지하고 네트워크 부하를 줄일 수 있다.
 * 스팸 필터링: 메일 주소가 스팸 목록에 있는지 확인하여 스팸을 필터링할 수 있다.
