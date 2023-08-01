@@ -46,12 +46,17 @@ $ docker rm $(docker ps -a -q)
 ```
 docker run -d -name m—redis -p 6379:6379 --network m-network --privileged=true -v /opt/docker/redis/conf/redis.conf:/etc/redis/redis.conf -v /opt/docker/redis/data:/data redis:6.0.3 redis-server /etc/redis/redis.conf
 ```
-* -d : 백그라운드 실행
-* -p : port를 매핑
-* -h : container host name
-* —-network : 네트워크 지정, 동일한 네트워크 지정하면 컨테이너 간 네트워크 가능하다
+* -d: detached mode로 백그라운드 실행
+* -p: host와 container의 port를 매핑 <host port>:<container port>
+* -h: container host name
+* —-network: container가 사용 할 네트워크 지정, 동일한 네트워크 지정하면 컨테이너 간 네트워크 가능하다
 * --name: container 이름을 지정
-* —-privileged: true면 컨테이너의 root사용자에게 root 권한을 부여
+* —-privileged: true면 컨테이너의 root사용자에게 root 권한을 부여되어 컨테이너에서 host 자원을 접근 가능
+* -v: host와 volumn을 공유 {host directory}:{contaier-dir}
+
+하위 명령어로 로그 확인
+
+`docker logs -f fudy-redis`
 
 ### Docker Compose
 Docker Compose는 multi-container Docker 애플리케이션을 정의하고 실행하기 위한 도구다. 많은 양의 명령어를 입력하는 대신 yaml 파일을 통해 컨테이너를 쉽게 생성할 수 있고 커맨드 라인 도구로 시작, 정지, 재부팅, 삭제 등의 작업을 포함하여 multi-container를 관리할 수 있다.
@@ -64,11 +69,11 @@ version: '3.5'
 services:
   redis:
     image: redis:6.0.3
-    container_name: fudy-redis
+    container_name: m-redis
     ports:
       - 6379:6379
     networks:
-      - fudy-network
+      - m-network
     volumes:
       - /opt/docker/redis/conf/redis.conf:/etc/redis/redis.conf
       - /opt/docker/redis/data:/data
@@ -80,4 +85,7 @@ networks:
 
 ```
 하위 명령어로 redis container를 실행한다.
-`docker-compose -f /opt/docker/compose.yaml up -d `
+`docker-compose -f /opt/docker/compose.yaml up -d`
+
+#### compose.yaml 가이드라인 문서는 하위를 참고
+[Compose file](https://docs.docker.com/compose/compose-file/compose-file-v3/)
