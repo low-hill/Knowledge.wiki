@@ -59,6 +59,25 @@ Docker Compose는 multi-container Docker 애플리케이션을 정의하고 실�
 #### Docker Compose를 통한 Redis 설치
 * /docker/compose.yml파일에 하위 내용을 추가한다.
 ```
+
+version: '3.5'
+services:
+  redis:
+    image: redis:6.0.3
+    container_name: fudy-redis
+    ports:
+      - 6379:6379
+    networks:
+      - fudy-network
+    volumes:
+      - /opt/docker/redis/conf/redis.conf:/etc/redis/redis.conf
+      - /opt/docker/redis/data:/data
+    command:
+      /bin/bash -c "redis-server /etc/redis/redis.conf"
+networks:
+  fudy-network:
+    external: true
+
 ```
 하위 명령어로 redis container를 실행한다.
-``
+`docker-compose -f /opt/docker/compose.yaml up -d `
