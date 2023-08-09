@@ -10,5 +10,5 @@
   * [Vim 단축키](https://github.com/low-hill/Knowledge/wiki/Vim-%EB%8B%A8%EC%B6%95%ED%82%A4)
 * [Tomcat performance tuning](https://github.com/low-hill/Knowledge/wiki/Tomcat-performance-tuning)
 * DB
-  * [MySql](https://github.com/low-hill/Knowledge/wiki/mybatis)
+  * [MySql](https://github.com/low-hill/Knowledge/wiki/Mysql)
   * [MariaDB](https://github.com/low-hill/Knowledge/wiki/MariaDB)
