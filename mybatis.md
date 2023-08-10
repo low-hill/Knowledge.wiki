@@ -18,6 +18,7 @@
   </choose>
 </where>
 ```
+
 ### insert duplicate update with foreach
 #### on duplicate key update column에 values를 사용
 ```
@@ -45,6 +46,7 @@ useGeneratedKeys=”true” 로 설정하고 keyProperty에 자동생성키 컬�
   values (#{username},#{password},#{email},#{bio})
 </insert>
 ```
+
 * 다중 레코드 입력 시
 ```
 <insert id="insertAuthor" useGeneratedKeys="true"
@@ -76,6 +78,7 @@ useGeneratedKeys=”true” 로 설정하고 keyProperty에 자동생성키 컬�
   VALUES (#{...}, ...)
 </insert>
 ```
+
 ##### Reference
 * [https://mybatis.org/mybatis-3/]
 * [https://deeplify.dev/back-end/spring/select-key]
@@ -87,20 +90,24 @@ useGeneratedKeys=”true” 로 설정하고 keyProperty에 자동생성키 컬�
   * idArg - ID 인자. 전반적으로 성능을 향상
   * arg - 생성자에 삽입되는 일반적인 결과
 * id – ID 결과. 전반적으로 성능을 향상
+
 ```
 <id property="id" column="컬럼명"/>
 ```
+
 * result – 필드나 자바빈 프로퍼티에 삽입되는 일반적인 결과
 ```
 <result property="필드명" column="컬럼명"/>
 ```
+
 * association – 복잡한 타입의 연관관계. 많은 결과는 타입으로 나타난다.
 * 중첩된 결과 매핑 – resultMap 스스로의 연관관계
 * collection – 복잡한 타입의 컬렉션
 * 중첩된 결과 매핑 – resultMap 스스로의 연관관계
 * discriminator – 사용할 resultMap 을 판단하기 위한 결과값을 사용
   * case – 몇가지 값에 기초한 결과 매핑
-  
+ 
+ 
 ### association
 association 엘리먼트는 “has-one”타입의 관계를 다룬다.
 
@@ -133,6 +140,7 @@ association 엘리먼트는 “has-one”타입의 관계를 다룬다.
 #### 관계를 위한 내포된 결과(Nested Results)
 
 개별구문을 실행하는 것 대신에 테이블을 함께 조인
+
 ```
 <resultMap id="blogResult" type="Blog">
   <id property="id" column="blog_id" />
@@ -160,8 +168,10 @@ association 엘리먼트는 “has-one”타입의 관계를 다룬다.
   where B.id = #{id}
 </select>
 ```
+
 * id 엘리먼트는 내포된 결과 매핑에서 매우 중요한 역할을 담당한다. 결과 중 유일한 것을 찾아내기 위한 한개 이상의 프로퍼티를 명시해야만 한다. 가능하면 결과 중 유일한 것을 찾아낼 수 있는 프로퍼티들을 선택하라. 기본키가 가장 좋은 선택이 될 수 있다.
 #### resultMap 재사용하기
+
 ```
 <resultMap id="blogResult" type="Blog">
   <id property="id" column="blog_id" />
@@ -181,8 +191,10 @@ association 엘리먼트는 “has-one”타입의 관계를 다룬다.
   <result property="bio" column="author_bio"/>
 </resultMap>
 ```
+
 ### collection
 “has many”타입의 관계를 다룬다.
+
 ```
 <resultMap id="blogResult" type="Blog">
   <id property="id" column="blog_id" />
@@ -202,7 +214,7 @@ association 엘리먼트는 “has-one”타입의 관계를 다룬다.
 insert into table (col1) values (#{value})
 </insert>
 ```
-execute a batch in java code
+* execute a batch in java code
 ```
 List<String> names = new ArrayList<String>();
 names.add("Fred");
