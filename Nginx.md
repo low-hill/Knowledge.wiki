@@ -1,4 +1,4 @@
-### Nginx port
+## Nginx port
 * Nginx는 default port 는 80이고, SSL secure connection은 443port에서 발생한다.
 
 * Uncomplicated firewall정보로 서버의 open port 정보 확인하기
@@ -30,12 +30,14 @@ sudo ufw allow 'Nginx HTTP'
 sudo ufw status
 `
 
-### Nginx configuration 설정
+***
+
+## Nginx configuration 설정
 
 `
 sudo vim /etc/nginx/sites-available/example.com
 `
-  * configuration 파일 내용 
+  * configuration 파일 내용은 하위와 같다.
 
   ```
 server {
@@ -52,16 +54,17 @@ server {
         }
 }
 ```
-  * configuration 파일 syntax확인
+  * configuration 파일 syntax확인 명령어는 하위와 같다.
     * `
 sudo nginx -t
 `
-  * configuration 파일 수정 사항 적용을 위한 재기동
-    * `
+  * configuration 파일 수정 사항 적용을 위한 하위 명령어로 재기동 한다.
+    * 
+`
 sudo systemctl restart nginx
 `
 
-### Nginx active 상태 확인하기
+## Nginx active 상태 확인하기
 
 * `
 systemctl status nginx
@@ -78,7 +81,7 @@ Active: active (running) since 시간 정보
   * `
 inactive (dead)...
 `
-### Nginx 기동 command
+## Nginx 기동 command
 
 ```
 sudo systemctl start nginx
@@ -86,14 +89,16 @@ sudo systemctl start nginx
 sudo systemctl reload nginx
 ```
 
-### Nginx error 확인하기
+## Nginx error 확인하기
 
   * `
 sudo cat /var/log/nginx/error.log
 `
 
 
-### Maximum Throughput을 위한 Nginx 튜닝
+***
+
+## Maximum Throughput을 위한 Nginx 튜닝
 * worker_processes
   * default 1, 단일 프로세스 maximun은 1024
   * CPU Core 수 혹은 CPU Core * 2로 설정
