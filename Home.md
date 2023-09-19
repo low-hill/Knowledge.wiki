@@ -27,3 +27,5 @@
   * [MariaDB](https://github.com/low-hill/Knowledge/wiki/MariaDB)
 * Spring
   * [Spring APO & Cache](https://github.com/low-hill/Knowledge/wiki/Spring-AOP,-Cache)
+* Clean code
+  * [Java Best Practices for Clean Code](https://github.com/low-hill/Knowledge/wiki/Java-Best-Practices-for-Clean-Code)
