@@ -43,8 +43,6 @@ sliding window의 window는 고정된 크기 또는 특정 조건에 따라 확�
 
 ### 적용 사례
 
-Social networks: BFS can be used to find the shortest path between two users in a social network, which may represent the degree of separation or the number of mutual connections between them.
-
 * 소셜 네트워크: 소셜 네트워크에서 두 사용자 간 최단 경로를 찾는 데 사용할 수 있고, 이는 사용자 간의 분리 정도나 상호 연결 수를 나타낼 수 있다.
 * 웹 크롤러: Google과 같은 검색 엔진은 BFS 기반 알고리즘을 사용하여 초기 URL에서 시작하여 하이퍼링크를 너비 우선 순서로 따라가면서 웹 페이지를 웹 페이지를 크롤링하고 색인을 생성한다.
 * GPS 내비게이션: 도로 유형, 교통 상황 및 거리 등 다양한 제약 조건을 고려하여 지도에서 두 위치 사이의 최단 경로를 찾는 데 BFS를 사용할 수 있습니다.
