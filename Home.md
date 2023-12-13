@@ -19,7 +19,7 @@
 * Java
   * [JVM](https://github.com/low-hill/Knowledge/wiki/JVM)
   * [Java Best Practices for Clean Code](https://github.com/low-hill/Knowledge/wiki/Java-Best-Practices-for-Clean-Code)
-  * [8 Scenarios worth Using Java Lambda For]
+  * [8 Scenarios worth Using Java Lambda For](https://github.com/low-hill/Knowledge/wiki/Lambda-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 * Linux
   * [Linux Command](https://github.com/low-hill/Knowledge/wiki/Linux-Command)
   * [Vim 단축키](https://github.com/low-hill/Knowledge/wiki/Vim-%EB%8B%A8%EC%B6%95%ED%82%A4)
