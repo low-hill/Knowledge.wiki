@@ -162,8 +162,8 @@ netstat -anp|grep 'TIME_WAIT'|wc -l
 * file 혹은 directory 찾기
 
 `find / -type d -name '디렉토리명'` – 이름으로 directory 찾기
-`find /etc/ -name "searchargument"` – /etc 디렉토리에서 이름이 search 인수로 시작하는 파일을 찾습니다Finds files with names starting with searchargument in the /etc directory.
-`find /etc/ -size +50000k` – Finds files larger than 50000k in size in the /etc directory.
+`find /etc/ -name "searchargument"` – /etc 디렉토리에서 이름이 searchargument로 시작하는 파일을 찾는다
+`find /etc/ -size +50000k` – /etc 디렉토리에서 50000k보다 큰 파일을 찾는다
 
 ### locate filename – file의 location을 표시
 
