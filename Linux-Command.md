@@ -20,6 +20,9 @@ pid 에 대한 CPU, 메모리, 디스크 사용량 출력
 -r | 메모리 사용량 확인
 -d | 디스크 사용량 확인
 
+***
+
+## Processes
 
 ### top
 * top -d 10
@@ -46,6 +49,9 @@ ulimit 명령어를 통한 변경
 
 > ulimit -u 1000 [max user process갯수 수정; 단일 유저가 사용 가능한 최대 프로세스 갯수]
 
+
+
+***
 
 ## file 관련 명령어
 
@@ -98,6 +104,8 @@ netstat -anp|grep 'TIME_WAIT'|wc -l
 `
 
 
+***
+
 ## File/Directory 권한
 
 ### chmod
@@ -130,6 +138,8 @@ netstat -anp|grep 'TIME_WAIT'|wc -l
 파일 및 파일 시스템에 대한 정보를 제공하는 명령;
 * Stat 명령은 파일 크기, 액세스 권한, 사용자 ID 및 그룹 ID, 파일의 생성 시간 액세스 시간과 같은 정보를 제공한다.
 
+
+***
 
 ## Search
 
