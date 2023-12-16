@@ -30,4 +30,5 @@
 * Spring
   * [Spring APO & Cache](https://github.com/low-hill/Knowledge/wiki/Spring-AOP,-Cache)
   * [Spring Rest Doc](https://github.com/low-hill/Knowledge/wiki/Spring-Rest-Doc)
+  * [Spring Data JPA 성능 최적화](https://github.com/low-hill/Knowledge/wiki/Spring-Data-JPA-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
 
