@@ -37,3 +37,49 @@ public class Author {
     // Constructors, getters, setters
 }
 ```
+
+2. Fetch 전략
+
+Fetch 전략은 엔티티를 조회할 때 연관관계에 매핑되어 있는 엔티티를 데이터베이스에서 값을 가져오는 방식으로 EAGER(즉시로딩), LAZY(지연로딩) 2가지 전략이 있다.
+* 즉시 로딩: 엔티티를 조회할 때 연관된 엔티티도 함께 조회
+* 지연 로딩: 연관된 엔티티를 실제 사용할 때 조회
+
+Fetch 전략을 통한 최적화 시 아래와 같은 상황을 고려할 수 있다.
+* 연관관계에 매핑되어 있는 엔티티의 불필요한 로드를 방지하려면 적절한 Fetch 전략을 선택해야 한다.
+* JPQL에서 성능 최적화를 위해 제공하는 JOIN FETCH 절을 사용하여 연관된 엔티티를 한 번의 쿼리로 효율적으로 로드 할 수 있다.
+
+Author와 Book이라는 두 엔티티를 예로 Fetch 전략을 설정하는 방법은 다음과 같다.
+
+```
+@Entity
+public class Author {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String name;
+
+    @OneToMany(mappedBy = "author", fetch = FetchType.LAZY) // Lazy fetch strategy
+    private List<Book> books = new ArrayList<>();
+
+    // getters and setters
+}
+
+@Entity
+public class Book {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String title;
+
+    @ManyToOne(fetch = FetchType.EAGER) // Eager fetch strategy
+    @JoinColumn(name = "author_id")
+    private Author author;
+
+    // getters and setters
+}
+```
+
+Author 엔티티는 Book 엔티티와 일대다(OnetoMany) 관계를 갖고 있고 Book 컬렉션에 대해 지연 로딩으로 설정 되어 Author를 가져올 때 Book컬렉션은 코드에서 실제로 액세스할 때까지 로드되지 않는다.
+Book 엔터티는 Author 엔터티와 다대일(ManyToOne) 관계를 갖고 있고 Author 필드에 대해 즉시 로딩으로 설정 되어 책 정보 가져올 때 관련 저자를 즉시 ​​가져 온다.
