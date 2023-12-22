@@ -90,5 +90,50 @@ Book 엔터티는 Author 엔터티와 다대일(ManyToOne) 관계를 갖고 있�
 
 Batch fetching은 ToMany 관계의 조인에서는 오직 필요한 정보만 조회되도록 쿼리를 최적화하는 데 사용되는 기술로, 연관관계에 매핑되어 있는 엔티티를 로드할 때 수행되는 개별 데이터베이스 쿼리 수를 줄여 성능을 향상시키고 N+1 쿼리 문제를 최소화한다.
 
-* Batch fetching로 단일 쿼리로 여러 엔티티를 조회하여 N+1 쿼리 문제를 최소화
+* Batch fetching로 단일 쿼리로 여러 엔티티를 조회하여 N+1 쿼리 문제를 해결
 * @BatchSize 혹은 configuration properties으로 batch size를 설정
+  * @BatchSize( size = n ) - SQL IN절에서 n개만큼 조회
+
+Order와 OrderItem이라는 두 개의 엔티티를 Batch fetching으로 주문 항목 정보를 조회하는 예를 살펴본다.
+
+```
+@Entity
+public class Order {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    // Other order attributes, getters, setters
+}
+
+@Entity
+public class OrderItem {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @ManyToOne(fetch = FetchType.LAZY) // Use LAZY to avoid loading items eagerly
+    @JoinColumn(name = "order_id")
+    private Order order;
+
+    // Other order item attributes, getters, setters
+}
+```
+
+* Batch fetching으로 order item 조회하기
+
+@BatchSize으로 연관관계에 매핑되어 있는 엔티티 조회를 위한 배치 사이즈를 지정하여 단일 쿼리로 설정 한 사이즈의 엔티티를 가져올 수 있다. 아래와 같이 size를 10으로 설정하면 order와 그에 해당되는 order item을 10개씩 가져온다.
+```
+@Entity
+@BatchSize(size = 10) // Set the batch size for batch fetching
+public class Order {
+    // ...
+}
+```
+
+## 4. Caching
+
+캐싱은 데이터베이스 접근 횟수를 줄여 애플리케이션 성능을 크게 개선할 수 있다.
+
+* Spring Cache나 Ehcache 또는 Caffeine과 같은 third-party 솔루션을 사용하여 데이터베이스 접근 횟수를 줄인다.
+* 2차 캐시를 적절히 활용하여 데이터베이스 접근 횟수를 줄인다. 
