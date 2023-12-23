@@ -137,3 +137,54 @@ public class Order {
 
 * Spring Cache나 Ehcache 또는 Caffeine과 같은 third-party 솔루션을 사용하여 데이터베이스 접근 횟수를 줄인다.
 * 2차 캐시를 적절히 활용하여 데이터베이스 접근 횟수를 줄인다. 
+  * 2차 캐시는 애플리케이션 범위의 캐시로, 애플리케이션을 종료할 때까지 캐시가 유지된다
+
+아래 예는 @Cacheable를 함수에 적용하여 캐시 생성, @CacheEvict로 캐시 제거, @CachePut 캐시 수정하는 코드이다.
+
+```
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.stereotype.Service;
+
+@Service
+public class ProductService {
+
+    @Cacheable("products")
+    public Product getProductById(Long productId) {
+        // Simulate fetching data from the database
+        return databaseService.fetchProductById(productId);
+    }
+
+    @CacheEvict(value = "products", key = "#productId")
+    public void updateProduct(Long productId, Product updatedProduct) {
+        // Simulate updating data in the database
+        databaseService.updateProduct(productId, updatedProduct);
+    }
+
+    @CachePut(value = "products", key = "#productId")
+    public Product updateProduct(Long productId, Product updatedProduct) {
+        // Simulate updating data in the database
+        databaseService.updateProduct(productId, updatedProduct);
+
+        return updatedProduct;
+    }
+}
+```
+ 
+## 5.쿼리 최적화
+
+쿼리 최적화로 데이터베이스 부하를 최소화하고 응답 시간이 더 빨라지도록 한다.
+
+* JPQL 또는 Criteria API 쿼리를 효율적으로 작성하여 필요한 데이터만 가져오도록 한다. SELECT * 사용을 지양한다.
+* projection 필요한 필드만 가져온다.(예: SELECT NEW 또는 DTO Projection)
+
+아래는 쿼리 메소드를 사용하여 데이터를 조회하는 코드이다.
+* findBy[FieldName][Between]
+
+```
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.List;
+
+public interface ProductRepository extends JpaRepository<Product, Long> {
+    List<Product> findByPriceBetween(double minPrice, double maxPrice);
+}
+```
