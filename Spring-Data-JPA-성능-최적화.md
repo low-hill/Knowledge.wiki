@@ -188,3 +188,65 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
     List<Product> findByPriceBetween(double minPrice, double maxPrice);
 }
 ```
+
+## 6. Pagination과 정렬
+
+페이징 및 정렬을 사용하면 대량의 데이터를 처리할 때 애플리케이션의 성능이 향상될 수 있다. 데이터베이스 전체를 조회하는 대신 조회 결과 수를 제한하고 특정 기준에 따라 정렬하면 데이터베이스에서 처리하고 반환해야 하는 데이터의 양을 줄여 응답 시간을 단축하고 성능을 향상시킬 수 있다.
+
+Spring Data JPA 내에서 Pageable 인터페이스로 페이징을 구현한다. 이 인터페이스를 사용하면 단일 페이지 갯수, 정렬 및 페이지 번호를 정의할 수 있습니다.
+
+```
+Pageable pageable = PageRequest.of(pageNumber, pageSize, Sort.by(sortBy).descending());
+```
+위 코드에서 pageNumber는 현재 페이지 번호이고, pageSize는 페이지당 반환할 결과 수이며, sortBy는 내림차순으로 정렬할 필드이다.
+
+Once you have a Pageable object, you can use it to query the database and get a page of results. Here's an example of using paging and sorting to get a page of results from a Product repository:
+
+
+아래는 Pageable 오브젝트 생성 후 페이징 및 정렬된 결과를 조회하는 코드이다.
+```
+public Page<Product> findProducts(String keyword, Pageable pageable) {
+    return productRepository.findByName(keyword, pageable);
+}
+```
+
+## 7. @Transactional(readOnly = true)
+
+@Transactional(readOnly = true)를 사용하면 불필요한 데이터 변경(등록, 수정, 삭제)을 예방할 수 있고 성능을 최적화 할 수 있다.
+  * 영속성 컨텍스트가 변경 감지를 위한 Snapshot을 따로 저장하지 않아 메모리 절약 및 성능 향상
+  * JPA 세션 flush 모드가 MANUAL로 설정되어 트랜젝션 커밋시 영속성 컨텍스트가 자동으로 flush되지 않으므로 Entity 예상치 못한 수정을 방지
+  * 직관적으로 메서드가 조회용 메서드임을 알 수 있어 가독성 향상
+
+```
+@Service
+@Transactional(readOnly = true)
+public class OrderService {
+    @Autowired
+    private OrderRepository orderRepository;
+
+    public List<Order> getOrdersByStatus(OrderStatus status) {
+        return orderRepository.findOrdersByStatus(status);
+    }
+}
+```
+
+## 8. Batch 처리
+
+Use batch processing for bulk inserts, updates, and deletes. Spring Data JPA supports batch operations through the saveAll() and deleteAllInBatch() methods.
+
+Spring Data JPA에서 saveAll() 및 deleteAllInBatch() 메서드를 통해 Batch Insert/Delete를 구현합니다.
+
+```
+@Service
+public class OrderService {
+    @Autowired
+    private OrderRepository orderRepository;
+
+    public List<Order> saveOrders(List<Order> orders) {
+        return orderRepository.saveAll(orders);
+    }
+}
+```
+
+Reference
+* https://medium.com/@avi.singh.iit01/optimizing-performance-with-spring-data-jpa-85583362cf3a
