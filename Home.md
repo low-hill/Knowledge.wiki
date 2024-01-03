@@ -22,6 +22,7 @@
   * [Spring APO & Cache](https://github.com/low-hill/Knowledge/wiki/Spring-AOP,-Cache)
   * [Spring Rest Doc](https://github.com/low-hill/Knowledge/wiki/Spring-Rest-Doc)
   * [Spring Data JPA 성능 최적화](https://github.com/low-hill/Knowledge/wiki/Spring-Data-JPA-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)
+  * [Spring Boot에서 Tomcat 튜닝](https://github.com/low-hill/Knowledge/wiki/Spring-Boot%EC%97%90%EC%84%9C-Tomcat-%ED%8A%9C%EB%8B%9D)
 * Linux
   * [Linux Command](https://github.com/low-hill/Knowledge/wiki/Linux-Command)
   * [Vim 단축키](https://github.com/low-hill/Knowledge/wiki/Vim-%EB%8B%A8%EC%B6%95%ED%82%A4)
