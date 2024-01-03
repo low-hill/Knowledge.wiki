@@ -83,7 +83,8 @@ JVM을 최적화하여 톰캣 기반 어플리케이션이 효율적으로 실�
   * 상황에 따라 필요한 가비지 컬렉션 방식을 설정해서 사용해야 하고 일반적으로 선택할 수 있는 방식은 다음과 같다.
        > Parallel Garbage Collector (GC)
       * 대부분의 애플리케이션 특히 수명이 짧은 객체가 많은 애플리케이션에 적합하다.
-       > Concurrent Mark-Sweep (CMS) GC
+       > CMS GC (Concurrent Mark-Sweep)
+      * stop-the-world 시간이 짧지만 오버헤드가 발생한다.
 
 Reference
 * [3 Ways to tune Apache Tomcat in Spring Boot](https://medium.com/@dharampro/3-ways-to-tune-apache-tomcat-in-spring-boot-891691915cb2)
