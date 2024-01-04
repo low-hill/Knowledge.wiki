@@ -82,10 +82,24 @@ JVM을 최적화하여 톰캣 기반 어플리케이션이 효율적으로 실�
   * 가비지 컬렉션는 JVM의 메모리 관리를 담당하므로 적절한 가비지 컬렉션을 선택하면 어플리케이션의 성능에 큰 영향을 미칠 수 있다.
   * 상황에 따라 필요한 가비지 컬렉션 방식을 설정해서 사용해야 하고 일반적으로 선택할 수 있는 방식은 다음과 같다.
        > Parallel Garbage Collector (GC)
-      * 대부분의 애플리케이션 특히 수명이 짧은 객체가 많은 애플리케이션에 적합하다.
+      * 대부분의 애플리케이션 특히 수명이 짧은 객체가 많은 어플리케이션에 적합.
        > CMS GC (Concurrent Mark-Sweep)
       * stop-the-world 시간이 짧지만 오버헤드가 발생한다.
+       > G1 Garbage Collector
+      * 64비트 컴퓨터 최적화된 GC로 4GB 이상의 Heap size 에 적합
+      * 지연 시간이 짧고 pause time이 예측가능한 어플리케이션에 적합 (빠른 응답과 짧은 pause time)
+       > ZGC (Z Garbage Collector)
+      * 최신 JVM 버전(Java 15에 release)에서 사용할 수 있는 지연 시간이 GC로 대량의 메모리(8MB ~ 16TB)를 low-latency로 잘 처리
+      * 큰 heap size에서도 low-pause를 보장하기 때문에 빠른 응답시간을 제공해야 하는 어플리케이션에 적합
+
+* **Heap Memory 설정**
+최적의 JVM 성능을 위해서는 적절한 힙 사이즈 설정이 중요하다. 일반적인 힙 크기 옵션은 다음과 같다.
+
+  * -Xmx (maximum heap size): 에플리케이션의 메모리 필요에 따라 적절한 값으로 설정
+  * -Xms (initial heap size): 시작 성능과 메모리 효율성을 고려하여 초기 힙 사이즈를 설정
+  * -Xmn (young generation size): 객체 생성 패턴을 고려하여 young generation 사이즈 설정
 
 Reference
 * [3 Ways to tune Apache Tomcat in Spring Boot](https://medium.com/@dharampro/3-ways-to-tune-apache-tomcat-in-spring-boot-891691915cb2)
 * [spring boot docs application-properties server.tomcat](https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html#appendix.application-properties.server)
+* [Garbage Collector 제대로 알기](https://velog.io/@recordsbeat/Garbage-Collector-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%95%8C%EA%B8%B0#gc%ED%8A%9C%EB%8B%9D%EC%9D%B4%EB%9E%80-%EC%96%B4%EB%96%A4%ED%96%89%EC%9C%84)
