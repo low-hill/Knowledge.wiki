@@ -93,13 +93,24 @@ JVM을 최적화하여 톰캣 기반 어플리케이션이 효율적으로 실�
       * 큰 heap size에서도 low-pause를 보장하기 때문에 빠른 응답시간을 제공해야 하는 어플리케이션에 적합
 
 * **Heap Memory 설정**
-최적의 JVM 성능을 위해서는 적절한 힙 사이즈 설정이 중요하다. 일반적인 힙 크기 옵션은 다음과 같다.
+
+  최적의 JVM 성능을 위해서는 적절한 힙 사이즈 설정이 중요하다. 일반적인 힙 크기 옵션은 다음과 같다.
 
   * -Xmx (maximum heap size): 에플리케이션의 메모리 필요에 따라 적절한 값으로 설정
   * -Xms (initial heap size): 시작 성능과 메모리 효율성을 고려하여 초기 힙 사이즈를 설정
   * -Xmn (young generation size): 객체 생성 패턴을 고려하여 young generation 사이즈 설정
 
+* **JVM Option 설정**
+  
+  JVM 옵션을 설정하면 성능 및 메모리 관리에 영향을 미칠 수 있는데 일반적으로 사용되는 옵션은 아래와 같다.
+
+  * -XX:MaxMetaspaceSize: 최대 metaspace size
+  * -XX:MaxDirectMemorySize: 최대 direct memory size (어플리케이션 direct memory 사용이 빈번한 경우)
+
+부하 테스트를 수행하여 실제 트래픽을 시뮬레이션하고 성능 저하 없이 예상되는 부하를 처리할 수 있는지 확인 해야 한다.
+
 Reference
 * [3 Ways to tune Apache Tomcat in Spring Boot](https://medium.com/@dharampro/3-ways-to-tune-apache-tomcat-in-spring-boot-891691915cb2)
 * [spring boot docs application-properties server.tomcat](https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html#appendix.application-properties.server)
 * [Garbage Collector 제대로 알기](https://velog.io/@recordsbeat/Garbage-Collector-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%95%8C%EA%B8%B0#gc%ED%8A%9C%EB%8B%9D%EC%9D%B4%EB%9E%80-%EC%96%B4%EB%96%A4%ED%96%89%EC%9C%84)
+* [Java 메모리 관리](https://learn.microsoft.com/ko-kr/azure/spring-apps/concepts-for-java-memory-management)
