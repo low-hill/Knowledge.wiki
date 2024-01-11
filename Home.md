@@ -1,12 +1,6 @@
-* [Mybatis](https://github.com/low-hill/Knowledge/wiki/mybatis)
-* Redis
-  * [Redis 메모리 줄이기 및 성능](https://github.com/low-hill/Knowledge/wiki/Redis)
-  * [Redis caching problems](https://github.com/low-hill/Knowledge/wiki/Redis-cache-penetration,-cache-avalanche,-cache-breakdown)
 * System Design
   * [Algorithm](https://github.com/low-hill/Knowledge/wiki/Algorithm)
-* [Docker](https://github.com/low-hill/Knowledge/wiki/Docker)
-  * [Docker 명령어](https://github.com/low-hill/Knowledge/wiki/Docker#docker-%EB%AA%85%EB%A0%B9%EC%96%B4)
-  * [Docker Compose](https://github.com/low-hill/Knowledge/wiki/Docker#docker-compose)
+
 * [대용량 데이터 중복 제거 bitmap, Bloom filter](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter)
   * [BitMap](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter#bitmap)
   * [BloomFilter](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter#bloomfilter)
@@ -20,7 +14,7 @@
   * [YAGNI](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#3yagni-you-arent-gonna-need-it)
   * [SOLID](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#6-solid-principles)
 * design pattern
-  * []()
+  * [Circuit Breaker Pattern](https://github.com/low-hill/Knowledge/wiki/Circuit-Breaker-Pattern)
 * Spring
   * [Spring APO & Cache](https://github.com/low-hill/Knowledge/wiki/Spring-AOP,-Cache)
   * [Spring Rest Doc](https://github.com/low-hill/Knowledge/wiki/Spring-Rest-Doc)
@@ -33,6 +27,17 @@
 * DB
   * [MySql](https://github.com/low-hill/Knowledge/wiki/Mysql)
   * [MariaDB](https://github.com/low-hill/Knowledge/wiki/MariaDB)
+
+* [Mybatis](https://github.com/low-hill/Knowledge/wiki/mybatis)
+
+* Redis
+  * [Redis 메모리 줄이기 및 성능](https://github.com/low-hill/Knowledge/wiki/Redis)
+  * [Redis caching problems](https://github.com/low-hill/Knowledge/wiki/Redis-cache-penetration,-cache-avalanche,-cache-breakdown)
+
+
+* [Docker](https://github.com/low-hill/Knowledge/wiki/Docker)
+  * [Docker 명령어](https://github.com/low-hill/Knowledge/wiki/Docker#docker-%EB%AA%85%EB%A0%B9%EC%96%B4)
+  * [Docker Compose](https://github.com/low-hill/Knowledge/wiki/Docker#docker-compose)
 
 * [nginx](https://github.com/low-hill/Knowledge/wiki/Nginx)
   * [Nginx port](https://github.com/low-hill/Knowledge/wiki/Nginx#nginx-port)
