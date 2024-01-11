@@ -19,6 +19,8 @@
   * [KISS](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#1-dry-dont-repeat-yourself)
   * [YAGNI](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#3yagni-you-arent-gonna-need-it)
   * [SOLID](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#6-solid-principles)
+* design pattern
+  * []()
 * Spring
   * [Spring APO & Cache](https://github.com/low-hill/Knowledge/wiki/Spring-AOP,-Cache)
   * [Spring Rest Doc](https://github.com/low-hill/Knowledge/wiki/Spring-Rest-Doc)
