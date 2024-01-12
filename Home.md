@@ -1,7 +1,7 @@
 * System Design
   * [Algorithm](https://github.com/low-hill/Knowledge/wiki/Algorithm)
 
-* [대용량 데이터 중복 제거 bitmap, Bloom filter](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter)
+* 대용량 데이터 중복 제거 bitmap, Bloom filter
   * [BitMap](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter#bitmap)
   * [BloomFilter](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter#bloomfilter)
 * Java
