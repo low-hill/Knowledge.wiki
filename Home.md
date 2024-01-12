@@ -6,7 +6,7 @@
   * [BloomFilter](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter#bloomfilter)
 * Java
   * [JVM](https://github.com/low-hill/Knowledge/wiki/JVM)
-  * [Clean Code 사례](https://github.com/low-hill/Knowledge/wiki/Java-Best-Practices-for-Clean-Code)
+  * [Clean Code 사례](https://github.com/low-hill/Knowledge/wiki/Clean-Code-%EC%82%AC%EB%A1%80)
   * [Lambda 사용 시나리오](https://github.com/low-hill/Knowledge/wiki/Lambda-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 * 소프트웨어 개발원칙
   * [DRY](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#1-dry-dont-repeat-yourself)
