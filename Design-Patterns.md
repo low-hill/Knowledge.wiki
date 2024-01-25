@@ -43,3 +43,103 @@ public class ConfigurationManager {
     }
 }
 ```
+
+***
+## Strategy Pattern
+전략 패턴은 특정한 계열의 알고리즘(공통 인터페이스 또는 추상 클래스를 구현하는 구체적인 클래스)을 정의하고 각 알고리즘을 캡슐화하고 상호 교환 가능하게 만드는 행위 소프트웨어 디자인 패턴이다. 알고리즘을 사용하는 컨텍스트(context)​를 변경하지 않고도 알고리즘의 행위를 변경할 수 있다. 이 패턴은 컨텍스트와 전략 객체 간의 느슨한 결합을 촉진하여 코드를 확장 가능하고 유지보수에 용이하도록 한다.     
+전략 패턴에서 컨텍스트와 전략 객체는 핵심 구성 요소다.
+* 컨텍스트(Context)
+  * 컨텍스트는 전략 객체(구체적인 클래스 객체)에 대한 참조를 보유하고 특정 행위를 위임하는 변수(인터페이스 유형)이다.
+* 전략 객체
+  * 전략 객체는 컨텍스트에서 사용할 수 있는 알고리즘이나 행위를 객체로 정의한 구현체
+  * 전략 객체는 상호 교환이 가능하므로 런타임 중에 컨텍스트가 다른 전략간에 전환 할 수 있다.     
+
+### 예제로 알아보는 전략 패턴
+다음과 같이 결제 어플리케이션에 전략 디자인 패턴을 사용하여 가독성 및 유연성을 향상시키는 예를 살펴본다.     
+![image](https://github.com/low-hill/Knowledge/assets/6086626/552ff471-db57-4583-8540-38146ee63152)
+* 전략(추상화된 알고리즘/행위) 정의
+```
+interface PaymentMethod {
+    double calculateProcessingFee(double amount);
+}
+```
+* 다양한 행위/알고리즘을 정의하는 구체적인 클래스를 정의
+```
+@Component
+class CreditCardPayment implements PaymentMethod {
+    @Override
+    public double calculateProcessingFee(double amount) {
+        return amount * 0.01;
+    }
+}
+
+@Component
+class DebitCardPayment implements PaymentMethod {
+    @Override
+    public double calculateProcessingFee(double amount) {
+        return amount * 0.02;
+    }
+}
+
+@Component
+class NetBankingPayment implements PaymentMethod {
+    @Override
+    public double calculateProcessingFee(double amount) {
+        return amount * 0.005;
+    }
+}
+```
+* 컨텍스트(전략 실행)
+```
+@Service
+@Slf4j
+public class PaymentService {
+    private final PaymentMethod creditCardPayment;
+    private final PaymentMethod debitCardPayment;
+    private final PaymentMethod netBankingPayment;
+    private Map<String, PaymentMethod> paymentMethodsMap;
+
+    PaymentService(PaymentMethod creditCardPayment, 
+            PaymentMethod debitCardPayment, PaymentMethod netBankingPayment) {
+        this.creditCardPayment = creditCardPayment;
+        this.debitCardPayment = debitCardPayment;
+        this.netBankingPayment = netBankingPayment;
+    }
+
+    @PostConstruct
+    void init() {
+        paymentMethodsMap = new HashMap<>();
+        paymentMethodsMap.put("CreditCard", creditCardPayment);
+        paymentMethodsMap.put("DebitCard", debitCardPayment);
+        paymentMethodsMap.put("NetBanking", netBankingPayment);
+    }
+
+    public void processPayment(double amount, String paymentMethod) {
+        log.info("Processed amount: {}", 
+          paymentMethodsMap.get(paymentMethod)
+                           .calculateProcessingFee(amount));
+    }
+}
+```
+* 클라이언트(전략 교체/전략 실행 결과 얻음)
+```
+@Component
+class PaymentServiceClientRunner {
+
+    private final PaymentService paymentService;
+
+    public PaymentServiceClientRunner(PaymentService paymentService) {
+        this.paymentService = paymentService;
+    }
+
+    public void executePayment() {
+        // Process payment with amount 100.0 and payment method as "CreditCard"
+        paymentService.processPayment(100.0, "CreditCard");
+    }
+}
+```
+
+
+Reference
+* [Strategy Design Pattern — All You Need To Know](https://medium.com/@basecs101/strategy-design-pattern-all-you-need-to-know-updated-2024-e8a8303bd49e)
+* [Strategy Pattern](https://inpa.tistory.com/entry/GOF-%F0%9F%92%A0-%EC%A0%84%EB%9E%B5Strategy-%ED%8C%A8%ED%84%B4-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%B0%B0%EC%9B%8C%EB%B3%B4%EC%9E%90)
