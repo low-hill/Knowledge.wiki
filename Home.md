@@ -16,6 +16,7 @@
 * design pattern
   * [Circuit Breaker Pattern](https://github.com/low-hill/Knowledge/wiki/Circuit-Breaker-Pattern)
   * [Saga Pattern](https://github.com/low-hill/Knowledge/wiki/Saga-Pattern)
+  * [Design Patterns](https://github.com/low-hill/Knowledge/wiki/Design-Patterns)
 * Spring
   * [Spring APO & Cache](https://github.com/low-hill/Knowledge/wiki/Spring-AOP,-Cache)
   * [Spring Rest Doc](https://github.com/low-hill/Knowledge/wiki/Spring-Rest-Doc)
