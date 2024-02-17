@@ -23,3 +23,4 @@ Reference
 * [Saga 분산 트랜잭션 패턴](https://learn.microsoft.com/ko-kr/azure/architecture/reference-architectures/saga/saga)
 * [Microservices Series Part 1: Introduction to the Saga Pattern for Distributed Transactions](https://blog.stackademic.com/microservices-series-part-1-introduction-to-the-saga-pattern-for-distributed-transactions-be59b45b7e80)
 * [Saga Pattern for Microservices Distributed Transactions](https://medium.com/design-microservices-architecture-with-patterns/saga-pattern-for-microservices-distributed-transactions-7e95d0613345)
+* [MSA 환경에서 데이터 관리를 위한 필수사항- 고가용성과 데이터 동기화](https://www.samsungsds.com/kr/insights/mas_data.html)
