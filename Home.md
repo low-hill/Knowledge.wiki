@@ -31,6 +31,7 @@
   * [MariaDB](https://github.com/low-hill/Knowledge/wiki/MariaDB)
 * Cloud
   * [Serverless](https://github.com/low-hill/Knowledge/wiki/Serverless)
+  * [AWS 기반 온디맨드 비디오 서비스](https://github.com/low-hill/Knowledge/wiki/On%E2%80%90Demand-Streaming-Video-Streaming-Service)
 * [Mybatis](https://github.com/low-hill/Knowledge/wiki/mybatis)
 
 * Redis
