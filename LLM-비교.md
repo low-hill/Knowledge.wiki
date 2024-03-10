@@ -28,3 +28,4 @@ PaLM2는 약 5400억개의 매개변수를 가진 초대형 언어 모델이다.
 
 Reference:
 * https://blog-ko.superb-ai.com/what-is-the-alternative-to-llm-in-chatgpt/
+* https://medium.com/@aiwizard/llm-models-comparison-gpt-4-bard-llama-flan-ul2-bloom-9ad7c0c56ba5
