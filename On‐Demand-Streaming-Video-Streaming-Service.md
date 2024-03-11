@@ -66,3 +66,7 @@ HLS에 대한 데이터 흐름은 "원본 > 인코더 > 스트림 세그먼터 >
 
 Reference
 * https://americanopeople.tistory.com/337 [복세편살:티스토리]
+* https://dev.classmethod.jp/articles/try-converting-files-in-aws-elemental-media-convert/
+* https://ssue95.tistory.com/25
+* https://www.wowza.com/blog/what-is-transcoding-and-why-its-critical-for-streaming#h-choosing-a-transcoder
+* https://castr.com/blog/an-ultimate-guide-to-codec/
