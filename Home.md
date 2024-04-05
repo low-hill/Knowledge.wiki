@@ -31,7 +31,7 @@
   * [MariaDB](https://github.com/low-hill/Knowledge/wiki/MariaDB)
 * Cloud
   * [Serverless](https://github.com/low-hill/Knowledge/wiki/Serverless)
-  * [AWS 기반 온디맨드 비디오 서비스](https://github.com/low-hill/Knowledge/wiki/On%E2%80%90Demand-Streaming-Video-Streaming-Service)
+
 * [Mybatis](https://github.com/low-hill/Knowledge/wiki/mybatis)
 
 * Redis
@@ -49,6 +49,7 @@
   * [Nginx error 확인하기](https://github.com/low-hill/Knowledge/wiki/Nginx#nginx-error-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0)
   * [Maximum Throughput을 위한 Nginx 튜닝](https://github.com/low-hill/Knowledge/wiki/Nginx#maximum-throughput%EC%9D%84-%EC%9C%84%ED%95%9C-nginx-%ED%8A%9C%EB%8B%9D)
 
-* 프로젝트 관리
+* 프로젝트
+  * [온디맨드 비디오 서비스](https://github.com/low-hill/Knowledge/wiki/On%E2%80%90Demand-Streaming-Video-Streaming-Service)
   * [프로젝트 문서 템플릿](https://github.com/low-hill/Knowledge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
