@@ -15,6 +15,13 @@ MongoDB는 문서 지향(Document-Oriented) 데이터베이스 시스템이다.
 * On-Demand Materialized View (MongoDB 4.2 버전부터 지원)
   * 요청 시 머티리얼라이즈된 뷰는 쿼리 실행 시점에 실제 데이터를 생성하는 뷰이다. 이를 통해 MongoDB는 관계형 데이터베이스의 뷰 기능을 지원하면서도 문서 지향 모델의 장점을 활용할 수 있다. 뷰와 컬렉션을 적절히 사용하면 복잡한 쿼리를 단순화하고 특정 데이터 모델링이 가능합니다.
 
+## MongoDB의 주요 기능
+* 높은 성능
+  * embedded data models의 지원으로 데이터베이스 시스템의 I/O 줄임
+  * 인덱스로 빠른 쿼리를 지원하며 embedded documents와 배열의 키를 포함할 수 있음
+
+## Query API
+
 
 Reference
 * [MongoDB 메뉴얼](https://www.mongodb.com/docs/manual/introduction/)
