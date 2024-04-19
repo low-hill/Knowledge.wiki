@@ -21,6 +21,13 @@ MongoDB는 문서 지향(Document-Oriented) 데이터베이스 시스템이다.
   * 인덱스로 빠른 쿼리를 지원하며 embedded documents와 배열의 키를 포함할 수 있음
 
 ## Query API
+* MongoDB 쿼리 API는 CRUD뿐만 아니라 다음을 지원합니다:
+  * 데이터 집계
+  * 텍스트 검색 및 지리공간 쿼리
+
+## 고가용성
+
+
 
 
 Reference
