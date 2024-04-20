@@ -21,14 +21,24 @@ MongoDB는 문서 지향(Document-Oriented) 데이터베이스 시스템이다.
   * 인덱스로 빠른 쿼리를 지원하며 embedded documents와 배열의 키를 포함할 수 있음
 
 ## Query API
-* MongoDB 쿼리 API는 CRUD뿐만 아니라 다음을 지원합니다:
+* MongoDB 쿼리 API는 CRUD뿐만 아니라 다음을 지원한다:
   * 데이터 집계
   * 텍스트 검색 및 지리공간 쿼리
 
 ## 고가용성
+* MongoDB의 복제를 담당하는 replica set은 다음을 제공한다:
+자동 장애 조치 (automatic failover)
+데이터 중복성 (data redundancy)
+replica set은 동일한 데이터 세트를 유지관리하는 MongoDB 서버 그룹으로, 중복성을 제공하고 데이터 가용성을 높인다.
 
+## 수평 확장성
+MongoDB는 핵심 기능의 일부로 수평 확장성을 제공한다:
+* 샤딩은 클러스터 전체의 머신에 데이터를 분산한다.
+* 3.4부터 MongoDB는 샤드 키를 기반으로 데이터 zone을 만드는 것을 지원한다. 균형 잡힌 클러스터에서 MongoDB는 영역 내 샤드로 제한된 읽기와 쓰기를 지시한다. 자세한 정보는 Zones 설명서를 참조.
 
-
+## 다중 스토리지 엔진 지원
+* WiredTiger 스토리지 엔진(암호화 포함)
+* 인메모리 스토리지 엔진
 
 Reference
 * [MongoDB 메뉴얼](https://www.mongodb.com/docs/manual/introduction/)
