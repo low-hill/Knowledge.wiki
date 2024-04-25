@@ -50,7 +50,7 @@
   * [Maximum Throughput을 위한 Nginx 튜닝](https://github.com/low-hill/Knowledge/wiki/Nginx#maximum-throughput%EC%9D%84-%EC%9C%84%ED%95%9C-nginx-%ED%8A%9C%EB%8B%9D)
 
 * 프로젝트
-  * [](https://github.com/low-hill/Knowledge/wiki/%EB%A9%80%ED%8B%B0%EB%A6%AC%ED%8F%AC-vs-%EB%AA%A8%EB%85%B8%EB%A6%AC%ED%8F%AC)
+  * [멀티리포 vs 모노리포](https://github.com/low-hill/Knowledge/wiki/%EB%A9%80%ED%8B%B0%EB%A6%AC%ED%8F%AC-vs-%EB%AA%A8%EB%85%B8%EB%A6%AC%ED%8F%AC)
   * [온디맨드 비디오 서비스](https://github.com/low-hill/Knowledge/wiki/On%E2%80%90Demand-Streaming-Video-Streaming-Service)
   * [프로젝트 문서 템플릿](https://github.com/low-hill/Knowledge/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
