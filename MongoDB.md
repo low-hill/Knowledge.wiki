@@ -40,5 +40,12 @@ MongoDB는 핵심 기능의 일부로 수평 확장성을 제공한다:
 * WiredTiger 스토리지 엔진(암호화 포함)
 * 인메모리 스토리지 엔진
 
+## collection 
+* db.collection_name.drop()
+* db.collection_name.deleteMany({})
+  * db.users.deleteMany({ age: { $lt: 30 } })
+  * db.users.deleteMany({ createdAt: { $gte: new Date('2022-01-01') } })
+
+
 Reference
 * [MongoDB 메뉴얼](https://www.mongodb.com/docs/manual/introduction/)
