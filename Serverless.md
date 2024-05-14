@@ -23,6 +23,10 @@
 ### AWS Lambda
 AWS Lambda는 서버리스 컴퓨팅 서비스로, 사용자가 서버를 프로비저닝하거나 관리할 필요 없이 코드를 실행할 수 있도록 해준다. Lambda 함수는 사용자가 작성한 코드를 실행하고, 필요한 리소스를 자동으로 할당하며, 실행 시간에 따라 과금된다. 이 서비스를 사용하면 애플리케이션의 일부 또는 전체를 클라우드에서 실행할 수 있어 관리 작업을 최소화하고 확장성과 유연성을 높일 수 있다.
 
+#### Lambda 환경 변수 사용
+
+
+
 Reference
 * [서버리스란?](https://www.ibm.com/kr-ko/topics/serverless)
 * [서버리스 컴퓨팅](https://www.samsungsds.com/kr/insights/1232763_4627.html)
