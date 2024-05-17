@@ -37,3 +37,4 @@ Reference
 * [서버리스 컴퓨팅](https://www.samsungsds.com/kr/insights/1232763_4627.html)
 * [AWS-📚-람다Lambda-개념-원리](https://inpa.tistory.com/entry/AWS-%F0%9F%93%9A-%EB%9E%8C%EB%8B%A4Lambda-%EA%B0%9C%EB%85%90-%EC%9B%90%EB%A6%AC)
 * [Using Lambda environment variables](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html)
+* [Defining environment variables](https://wanago.io/2023/03/27/api-nestjs-aws-secret-manager/)
