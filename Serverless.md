@@ -44,8 +44,10 @@ AWS Lambda는 서버리스 컴퓨팅 서비스로, 사용자가 서버를 프로
 리소스를 추가하면 비용이 들기 때문에 요금이 증가하지 않도록 주의해야 한다. 다행히도 트래픽에 따라 리소스를 자동으로 확장할 수 있다. 다양한 메트릭을 기반으로 기존 애플리케이션 인스턴스가 한계에 도달했는지 예측하고 그에 따라 조치를 취할 수 있습니다.
 
 ### Auto Scaling
-Amazon AWS에는 아래와 같은 두 가지 자동 확장 유형이 있다.
+Amazon AWS ECS에는 아래와 같은 두 가지 자동 확장 유형이 있다.
 * #### Cluster Auto Scaling
+Amazon ECS는 Application Auto Scaling 서비스를 활용하여 Auto Scaling를 제공한다.
+
 * #### Service auto scaling
 
 
