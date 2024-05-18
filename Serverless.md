@@ -32,9 +32,23 @@ AWS Lambda는 서버리스 컴퓨팅 서비스로, 사용자가 서버를 프로
 환경 변수는 함수 호출 전에 평가되지 않는다. 정의한 모든 값은 문자열 그대로 취급되며 확장되지 않는다.
 
 
-Reference
+***
+
+### Cluster Auto Scaling
+애플리케이션의 단일 인스턴스가 대부분의 날의 부하를 처리할 수 있지만, 트래픽이 빠르게 증가할 수 있는 이벤트에 대비해야 한다. 이 문제를 해결하는 방법은 아래와 같이 방법이 있다.
+* #### 수직적 확장으로 해결
+기존 서버에 메모리 또는 더 빠른 CPU를 추가하여 수직적으로 확장하는 것입니다. 하지만 다운타임 없이 이를 달성하기는 쉽지 않다.
+* #### 수평적 확장으로 해결
+애플리케이션의 인스턴스를 더 많이 배포하고 인스턴스 간에 트래픽을 분산하여 수평적으로 확장하는 것이다. 그러면 인스턴스 중 하나가 오작동하더라도 다른 인스턴스로 워크로드를 손쉽게 분산할 수 있다. 또한 다운타임 없이 더 쉽게 작업을 수행할 수 있다.
+* #### 트래픽에 따른 리소스 자동 확장
+리소스를 추가하면 비용이 들기 때문에 요금이 증가하지 않도록 주의해야 한다. 다행히도 트래픽에 따라 리소스를 자동으로 확장할 수 있다. 다양한 메트릭을 기반으로 기존 애플리케이션 인스턴스가 한계에 도달했는지 예측하고 그에 따라 조치를 취할 수 있습니다.
+
+
+
+**Reference**
 * [서버리스란?](https://www.ibm.com/kr-ko/topics/serverless)
 * [서버리스 컴퓨팅](https://www.samsungsds.com/kr/insights/1232763_4627.html)
 * [AWS-📚-람다Lambda-개념-원리](https://inpa.tistory.com/entry/AWS-%F0%9F%93%9A-%EB%9E%8C%EB%8B%A4Lambda-%EA%B0%9C%EB%85%90-%EC%9B%90%EB%A6%AC)
 * [Using Lambda environment variables](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html)
 * [Defining environment variables](https://wanago.io/2023/03/27/api-nestjs-aws-secret-manager/)
+* [Scaling the number of application instances with Amazon ECS](https://wanago.io/2023/03/13/api-nestjs-ecs-scaling/)
