@@ -27,6 +27,12 @@ AWS Lambda는 서버리스 컴퓨팅 서비스로, 사용자가 서버를 프로
 Lambda Layer를 통한 코드 및 구성 공유는 Lambda 함수의 **[복잡성을 줄이는]** 데 중요한 요소가 될 수 있다.          
 AWS Lambda는 인프라 구축 없이 애플리케이션을 구축할 수 있는 강력한 도구를 제공한다. 그러나 Lambda 함수를 배포하는 과정은 코드 파일을 물리적으로 복사해야 하므로 많은 리소스와 시간이 소요될 수 있다. 이러한 방식은 특히 복잡성을 가진 서버리스 애플리케이션을 작업할 때 코드 중복을 초래할 수 있습니다. AWS Lambda Layer는 공통 요소를 생성하여 Lambda 함수에 통합할 수 있게 함으로써 복잡성을 줄입니다. 
 
+### Lambda Step Function
+multi-page user workflows에서 state machines은 자주 등장하는 기능으로, 특정 순서로 작동하고 구성 가능한 출력을 제공해야 한다. AWS는 이러한 요구를 공통 패턴으로 인식하고 Step Functions를 솔루션으로 제시했다.         
+[AWS Step Functions](https://lumigo.io/aws-serverless-ecosystem/aws-step-functions-limits-use-cases-best-practices/)를 사용하면 구성 가능한 state machines을 통해 Lambda 함수의 배포 및 사용을 관리할 수 있다. 이를 통해 각 구성 요소가 독립적으로 동작하는 서버리스 애플리케이션에서 전통적인 문제인 애플리케이션 상태를 관리할 수 있다. AWS 대시보드의 사용자 인터페이스를 활용하면 편리한 함수 디자이너를 사용하여 Step Function 기반 상태 머신을 쉽게 구성하거나, [Amazon States Language](https://docs.aws.amazon.com/step-functions/latest/dg/concepts-amazon-states-language.html)를 통해 심도 있는 설정도 가능하다.        
+![image](https://github.com/low-hill/Knowledge/assets/6086626/9c4768ce-1ed2-416b-86ad-386ca33396cb)
+
+
 #### Lambda 환경 변수 사용
 환경 변수를 사용하면 코드를 업데이트하지 않고도 함수의 동작을 조정할 수 있다. 환경 변수는 함수의 버전별 구성에 저장되는 문자열 쌍이다. Lambda 런타임은 환경 변수를 코드에서 사용할 수 있게 하고, 함수 및 호출 요청에 대한 정보를 포함하는 추가 환경 변수를 설정한다.      
 ![image](https://github.com/low-hill/Knowledge/assets/6086626/b7bf5e10-c9f5-44e3-86fc-f6768bda0330)
