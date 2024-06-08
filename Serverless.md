@@ -62,3 +62,4 @@ Amazon ECS는 Application Auto Scaling 서비스를 활용하여 Auto Scaling를
 * [Using Lambda environment variables](https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html)
 * [Defining environment variables](https://wanago.io/2023/03/27/api-nestjs-aws-secret-manager/)
 * [Scaling the number of application instances with Amazon ECS](https://wanago.io/2023/03/13/api-nestjs-ecs-scaling/)
+* [An Introduction to the AWS Serverless Ecosystem](https://lumigo.io/aws-serverless-ecosystem/)
