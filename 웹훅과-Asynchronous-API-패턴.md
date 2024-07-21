@@ -9,4 +9,24 @@
 * 리소스 효율성: 불필요한 API 호출을 줄여 시스템 리소스를 절약합니다.
 * 즉각적인 반응: 중요한 이벤트에 대해 실시간으로 대응할 수 있습니다.
 
+### 실제 애플리케이션에서의 웹훅 활용:
+
+1. 구독 서비스:
+   - 뉴스레터를 구독 시, 구독서비스는 웹훅으로 다음과 같은 작업을 다른 시스템에 알림
+     * 사용자 선호도 업데이트
+     * 환영 이메일 발송
+     * 구독 데이터 로깅
+
+2. 애플리케이션 통합:
+   - 다양한 서비스 간 실시간 통합에 활용되고, 다음과 같은 즉각적인 알림에 유용:
+     * 새로운 주문
+     * 사용자 가입
+     * 시스템 경고
+
+3. Payment Gateways:
+   - 전자결제 대행사는 웹훅을 사용하여 판매가에게 결제거래에 대해 알림:
+     * 주문 상태 업데이트
+     * 배송 프로세스 트리거
+     * 재고 관리
+
 * [Webhooks and Asynchronous APIs: Real-Time Communication Patterns](https://medium.com/@satyendra.jaiswal/webhooks-and-asynchronous-apis-real-time-communication-patterns-b6dee06b855d)
