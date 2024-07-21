@@ -31,4 +31,24 @@ c) Payment Gateways:
      * 배송 프로세스 트리거
      * 재고 관리
 
+
+## 5. 웹훅의 작동 방식
+
+> 1. 이벤트 발생
+   * 이벤트 발생 시 웹훅을 트러거합니다.
+   * 이벤트 예시: 새로운 사용자 가입, 파일 업데이트 등
+
+> 2. HTTP POST Request
+   * 이벤트 발생 시스템은 미리 등록된 수신 시스템의 웹훅 URL로 HTTP POST 요청을 보냅니다.
+
+> 3. 페이로드 전달
+   * 수신 시스템이 이벤트를 분석하고 처리할 수 있도록 payload에는 event관련 정보를 포함됩니다.
+
+> 4. 이벤트 처리
+   * 수신 시스템은 페이로드 정보를 분석하여 이벤트를 처리합니다.
+   * 처리 예시:
+     * 데이터베이스 업데이트
+     * 알림 발송
+     * 추가 작업 트리거
+
 * [Webhooks and Asynchronous APIs: Real-Time Communication Patterns](https://medium.com/@satyendra.jaiswal/webhooks-and-asynchronous-apis-real-time-communication-patterns-b6dee06b855d)
