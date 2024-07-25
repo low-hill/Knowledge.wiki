@@ -12,7 +12,7 @@
 * 대용량 데이터 중복 제거 bitmap, Bloom filter
   * [BitMap](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter#bitmap) & [BloomFilter](https://github.com/low-hill/Knowledge/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%91%EB%B3%B5-%EC%A0%9C%EA%B1%B0-%E2%80%90-bitmap,-Bloom-filter#bloomfilter)
 * API
-  * [Webhooks](https://github.com/low-hill/Knowledge/wiki/%EC%9B%B9%ED%9B%85%EA%B3%BC-Asynchronous-API-%ED%8C%A8%ED%84%B4) / [Asynchronous API](https://github.com/low-hill/Knowledge/wiki/Asynchronous-API)
+  * [Webhooks & Asynchronous API](https://github.com/low-hill/Knowledge/wiki/%EC%9B%B9%ED%9B%85%EA%B3%BC-Asynchronous-API-%ED%8C%A8%ED%84%B4)
 * Java
   * [JVM](https://github.com/low-hill/Knowledge/wiki/JVM)
   * [Clean Code 사례](https://github.com/low-hill/Knowledge/wiki/Clean-Code-%EC%82%AC%EB%A1%80)
