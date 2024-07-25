@@ -32,3 +32,9 @@ c) 마이크로서비스 아키텍처 지원
 d) 실시간 알림 구현
 * 채팅 애플리케이션에서 메시지 송수신에 활용
 * 이점: 지속적인 폴링 없이 실시간 데이터 업데이트 가능
+
+
+***
+
+### Reference
+[Webhooks and Asynchronous APIs: Real-Time Communication Patterns](https://medium.com/@satyendra.jaiswal/webhooks-and-asynchronous-apis-real-time-communication-patterns-b6dee06b855d)
