@@ -99,6 +99,12 @@ d) 실시간 알림 구현
 구현 방식: Promise, async/await, 콜백 함수
 이 두 패턴을 적절히 활용하면 높은 처리량과 낮은 지연 시간을 가진 시스템 구축이 가능합니다.
 
+
+
+***
+
+웹훅과 Asynchronous API 패턴을 Spring Boot로 구현한 데모소스입니다. 웹훅 이벤트 처리와 비동기 이메일 알림 전송 기능을 포함합니다.  
+* https://github.com/low-hill/springboot/tree/master/webhooks-demo
 ***
 ### Reference
 * [Webhooks and Asynchronous APIs: Real-Time Communication Patterns](https://medium.com/@satyendra.jaiswal/webhooks-and-asynchronous-apis-real-time-communication-patterns-b6dee06b855d)
