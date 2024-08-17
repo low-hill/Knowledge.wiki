@@ -26,7 +26,7 @@
 * DB
   * [MySql](https://github.com/low-hill/Knowledge/wiki/Mysql) / [MariaDB](https://github.com/low-hill/Knowledge/wiki/MariaDB)
 * Cloud
-  * [Serverless](https://github.com/low-hill/Knowledge/wiki/Serverless)
+  * [Serverless](https://github.com/low-hill/Knowledge/wiki/Serverless) / [AWS NAT gateway](https://github.com/low-hill/Knowledge/wiki/AWS-NAT-gateway)
 
 * [Mybatis](https://github.com/low-hill/Knowledge/wiki/mybatis)
 
