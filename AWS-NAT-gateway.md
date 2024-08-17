@@ -94,6 +94,7 @@ AWS NAT 게이트웨이는 Amazon Web Services에서 제공하는 관리형 네�
 ***
 ## AWS NAT Gateway 설정
 프라이빗 서브넷의 인스턴스들이 NAT Gateway를 통해 인터넷에 접근할 수 있도록 AWS NAT Gateway 설정 과정을 기술합니다:
+![image](https://github.com/user-attachments/assets/23b0715a-08c9-4cc5-932f-dc72608bfd4d)
 
 1. 퍼블릭 서브넷 선택:
 * 선택한 VPC 내의 퍼블릭 서브넷을 지정합니다.
@@ -110,3 +111,9 @@ AWS NAT 게이트웨이는 Amazon Web Services에서 제공하는 관리형 네�
   * 대상: 방금 생성한 NAT Gateway의 ID
 4. 변경 사항 저장:
 * 라우팅 테이블의 변경 사항을 저장합니다.
+
+
+***
+Reference
+* [NAT Gateway with AWS](https://medium.com/@sanjuthamke9699/nat-gateway-with-s-698e8bb3f477)
+* https://jaykos96.tistory.com/m/12
