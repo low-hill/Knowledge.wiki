@@ -4,6 +4,9 @@
 * 소프트웨어 개발원칙
   * [DRY](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#1-dry-dont-repeat-yourself) / [KISS](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#1-dry-dont-repeat-yourself) / [YAGNI](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#3yagni-you-arent-gonna-need-it) / [SOLID](https://github.com/low-hill/Knowledge/wiki/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%9B%90%EC%B9%99#6-solid-principles)
 
+* 암호학・보안
+  * [해시함수의 정의, 특징, 활용예시]()
+
 * design pattern
   * [Circuit Breaker Pattern](https://github.com/low-hill/Knowledge/wiki/Circuit-Breaker-Pattern)
   * [Saga Pattern](https://github.com/low-hill/Knowledge/wiki/Saga-Pattern)
