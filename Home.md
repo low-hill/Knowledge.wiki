@@ -37,7 +37,7 @@
   * [Redis 메모리 줄이기 및 성능](https://github.com/low-hill/Knowledge/wiki/Redis) / [Redis caching problems](https://github.com/low-hill/Knowledge/wiki/Redis-cache-penetration,-cache-avalanche,-cache-breakdown)
 
 * Docker
-  * [Docker 명령어](https://github.com/low-hill/Knowledge/wiki/Docker#docker-%EB%AA%85%EB%A0%B9%EC%96%B4) / [Docker Compose](https://github.com/low-hill/Knowledge/wiki/Docker#docker-compose)
+  * [Docker 명령어](https://github.com/low-hill/Knowledge/wiki/Docker#docker-%EB%AA%85%EB%A0%B9%EC%96%B4) / [Docker Compose](https://github.com/low-hill/Knowledge/wiki/Docker#docker-compose) / [Docker 이미지 줄이는 방법](https://github.com/low-hill/Knowledge/wiki/Docker-image-99%25%EB%8A%94-%EB%B9%84%EB%B2%95)
 
 * nginx
   * [Nginx port](https://github.com/low-hill/Knowledge/wiki/Nginx#nginx-port) / [Nginx configuration 설정](https://github.com/low-hill/Knowledge/wiki/Nginx#nginx-configuration-%EC%84%A4%EC%A0%95) / [Nginx active 상태 확인하기](https://github.com/low-hill/Knowledge/wiki/Nginx#nginx-active-%EC%83%81%ED%83%9C-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0) / [Nginx error 확인하기](https://github.com/low-hill/Knowledge/wiki/Nginx#nginx-error-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0) / [Maximum Throughput을 위한 Nginx 튜닝](https://github.com/low-hill/Knowledge/wiki/Nginx#maximum-throughput%EC%9D%84-%EC%9C%84%ED%95%9C-nginx-%ED%8A%9C%EB%8B%9D)
