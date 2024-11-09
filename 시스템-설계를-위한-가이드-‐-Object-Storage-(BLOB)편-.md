@@ -12,6 +12,8 @@ Object Storage, 또는 BLOB (Binary Large Object) 저장소는 방대한 비정�
 
 위의 클라우드 서비스들은 모두 대규모 데이터를 효율적으로 저장, 관리할 수 있는 Object Storage를 제공하며, 특히 웹 서비스, 대규모 애플리케이션, 데이터 분석 시스템 등에 최적화되어 있습니다.
 
+***
+
 # Object Storage에서의 Object의 개념
 
 Object는 단순히 하나의 데이터 덩어리로, 이미지, 비디오 또는 가상 머신(Virtual Machine)과 같은 다양한 형태로 존재할 수 있습니다. 각 Object는 기본적으로 세 가지 주요 요소로 구성됩니다:
