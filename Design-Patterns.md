@@ -1,4 +1,4 @@
-## Singleton Pattern
+# Singleton Pattern
 싱글톤 디자인 패턴는 클래스가 하나의 인스턴스만 가지도록 하고 여러 번 호출이 되더라도 인스턴스를 새로 생성하지 않고 최초 호출 시에 만들어두었던 인스턴스를 재활용하는 패턴이다.
 싱글톤 디자인 패턴는 어플리케이션에서 프로그램 전체에서 사용되는 구성 설정, 데이터베이스 커넥션 풀 또는 로거 관리와 같이 클래스의 인스턴스 수를 하나로 제한하려는 경우에 자주 사용된다.    
 
@@ -45,7 +45,20 @@ public class ConfigurationManager {
 ```
 
 ***
-## Strategy Pattern
+# Factory Design Pattern
+팩토리 패턴은 객체 생성의 과정을 추상화하는 *생성형 디자인 패턴*입니다. 이 패턴은 객체를 생성할 때, 객체의 구체적인 타입을 명시하지 않고, 서브클래스나 전문화된 팩토리 클래스에 객체 생성 책임을 위임합니다. 이러한 추상화는 코드의 유연성과 유지보수성을 높여줍니다. 
+
+#### 주요 장점:              
+팩토리 패턴을 사용하면 객체 생성이 비즈니스 로직에서 추상화되어, 시스템을 확장하거나 유지보수하기가 쉬워집니다.
+1. **객체 생성의 결합도 감소:** 클라이언트는 필요한 객체의 구체적인 클래스에 대해 알 필요가 없습니다. 클라이언트는 팩토리 메서드를 통해 객체를 요청하고, 팩토리는 적절한 객체를 생성하여 반환합니다.
+   
+2. **유지보수성 향상:** 객체 생성 로직이 팩토리에 집중되어 있기 때문에 객체 생성 방식에 변경이 필요할 경우, 해당 팩토리 내에서만 수정하면 됩니다. 이로 인해 클라이언트 코드나 다른 시스템 부분에 영향을 주지 않게 됩니다.
+
+3. **유연성 증가:** 팩토리 패턴은 새로운 객체 타입을 추가할 때 유리합니다. 클라이언트 코드를 수정하지 않고 새로운 팩토리 클래스나 메서드를 추가하여 새로운 객체 타입을 생성할 수 있습니다.
+
+
+***
+# Strategy Pattern
 전략 패턴은 특정한 계열의 알고리즘(공통 인터페이스 또는 추상 클래스를 구현하는 구체적인 클래스)을 정의하고 각 알고리즘을 캡슐화하고 상호 교환 가능하게 만드는 행위 소프트웨어 디자인 패턴이다. 알고리즘을 사용하는 컨텍스트(context)​를 변경하지 않고도 알고리즘의 행위를 변경할 수 있다. 이 패턴은 컨텍스트와 전략 객체 간의 느슨한 결합을 촉진하여 코드를 확장 가능하고 유지보수에 용이하도록 한다.     
 전략 패턴에서 컨텍스트와 전략 객체는 핵심 구성 요소다.
 * 컨텍스트(Context)
@@ -143,3 +156,7 @@ class PaymentServiceClientRunner {
 Reference
 * [Strategy Design Pattern — All You Need To Know](https://medium.com/@basecs101/strategy-design-pattern-all-you-need-to-know-updated-2024-e8a8303bd49e)
 * [Strategy Pattern](https://inpa.tistory.com/entry/GOF-%F0%9F%92%A0-%EC%A0%84%EB%9E%B5Strategy-%ED%8C%A8%ED%84%B4-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EB%B0%B0%EC%9B%8C%EB%B3%B4%EC%9E%90)
+* https://medium.com/@thecodebean/factory-design-pattern-implementation-in-java-bd16ebb012e2
+* https://blog.devgenius.io/design-pattern-factory-method-d218d77a015b
+* https://levelup.gitconnected.com/creational-design-pattern-factory-method-2bf56676111b
+* https://medium.com/nerd-for-tech/understanding-factory-method-design-pattern-4d7ba8f0dfc4
