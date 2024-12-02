@@ -20,9 +20,7 @@
 * API
   * [Webhooks & Asynchronous API](https://github.com/low-hill/Knowledge/wiki/%EC%9B%B9%ED%9B%85%EA%B3%BC-Asynchronous-API-%ED%8C%A8%ED%84%B4)
 * Java
-  * [JVM](https://github.com/low-hill/Knowledge/wiki/JVM)
-  * [Clean Code 사례](https://github.com/low-hill/Knowledge/wiki/Clean-Code-%EC%82%AC%EB%A1%80)
-  * [Lambda 사용 시나리오](https://github.com/low-hill/Knowledge/wiki/Lambda-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+  * [JVM](https://github.com/low-hill/Knowledge/wiki/JVM) / [Clean Code 사례](https://github.com/low-hill/Knowledge/wiki/Clean-Code-%EC%82%AC%EB%A1%80) / [Lambda 사용 시나리오](https://github.com/low-hill/Knowledge/wiki/Lambda-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4) / [Querydsl](https://www.baeldung.com/intro-to-querydsl)
 
 * Spring
   * [Spring APO & Cache](https://github.com/low-hill/Knowledge/wiki/Spring-AOP,-Cache) / [Spring Rest Doc](https://github.com/low-hill/Knowledge/wiki/Spring-Rest-Doc) / [Spring Data JPA 성능 최적화](https://github.com/low-hill/Knowledge/wiki/Spring-Data-JPA-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94) / [Spring Boot에서 Tomcat 튜닝](https://github.com/low-hill/Knowledge/wiki/Spring-Boot%EC%97%90%EC%84%9C-Tomcat-%ED%8A%9C%EB%8B%9D)
