@@ -57,5 +57,19 @@ MongoDB는 핵심 기능의 일부로 수평 확장성을 제공한다:
   * db.users.deleteMany({ createdAt: { $gte: new Date('2022-01-01') } })
 
 
+## 설계 시 고려사항
+* 컬렉션 설계
+  * 논리적 그룹화
+  * 접근 패턴 고려
+  * 인덱싱 전략
+* 도큐먼트 설계
+  * 데이터 접근 패턴
+  * 업데이트 빈도
+  * 관계 모델링
+* 성능 최적화
+  * 적절한 인덱스 설정
+  * 도큐먼트 크기 관리
+  * 효율적인 쿼리 설계
+
 Reference
 * [MongoDB 메뉴얼](https://www.mongodb.com/docs/manual/introduction/)
