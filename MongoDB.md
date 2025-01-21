@@ -35,16 +35,44 @@ RDBMS vs MongoDB 구조 비교
   * 데이터 집계
   * 텍스트 검색 및 지리공간 쿼리
 
-## 고가용성
+## 성능과 가용성을 극대화하기 위해 두 가지 핵심 기술
+### Replication: 데이터 가용성과 내구성 확보
 * MongoDB의 복제를 담당하는 replica set은 다음을 제공한다:
 자동 장애 조치 (automatic failover)
 데이터 중복성 (data redundancy)
 replica set은 동일한 데이터 세트를 유지관리하는 MongoDB 서버 그룹으로, 중복성을 제공하고 데이터 가용성을 높인다.
 
-## 수평 확장성
-MongoDB는 핵심 기능의 일부로 수평 확장성을 제공한다:
-* 샤딩은 클러스터 전체의 머신에 데이터를 분산한다.
-* 3.4부터 MongoDB는 샤드 키를 기반으로 데이터 zone을 만드는 것을 지원한다. 균형 잡힌 클러스터에서 MongoDB는 영역 내 샤드로 제한된 읽기와 쓰기를 지시한다. 자세한 정보는 Zones 설명서를 참조.
+### Sharding: 수평 확장성
+MongoDB에서 대용량 데이터베이스를 수평 확장하기 위한 기술로, 데이터를 여러 서버에 분산 저장하여 처리 성능을 높이는 방법입니다. 이는 특히 데이터의 크기나 처리량이 커짐에 따라 성능 병목을 방지하는 데 매우 유용합니다.
+#### 핵심 개념
+Shard: 데이터의 실제 저장 위치. 각 샤드는 전체 데이터의 일부를 저장하며, 독립적인 서버로 구성될 수 있습니다.
+Mongos: 클라이언트와 샤드 간의 인터페이스로, 클라이언트의 요청을 적절한 샤드로 라우팅하는 역할을 합니다.
+Config Servers: 샤드 간의 메타데이터를 관리하는 서버로, 데이터 분배 정보를 저장합니다.
+````mermaid
+graph TD
+    C[Config Servers] --> R[Router mongos]
+    R --> S1[Shard 1]
+    R --> S2[Shard 2]
+    R --> S3[Shard 3]
+    
+    subgraph "Shard 1"
+    S1 --> R1P[Replica Set Primary]
+    S1 --> R1S1[Replica Set Secondary]
+    S1 --> R1S2[Replica Set Secondary]
+    end
+    
+    subgraph "Shard 2"
+    S2 --> R2P[Replica Set Primary]
+    S2 --> R2S1[Replica Set Secondary]
+    S2 --> R2S2[Replica Set Secondary]
+    end
+    
+    subgraph "Shard 3"
+    S3 --> R3P[Replica Set Primary]
+    S3 --> R3S1[Replica Set Secondary]
+    S3 --> R3S2[Replica Set Secondary]
+    end
+````
 
 ## 다중 스토리지 엔진 지원
 * WiredTiger 스토리지 엔진(암호화 포함)
