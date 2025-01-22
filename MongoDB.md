@@ -47,10 +47,32 @@ Replication은 데이터의 가용성과 내구성을 확보하기 위해 MongoD
      * replica set은 동일한 데이터 세트를 유지관리하는 MongoDB 서버 그룹으로, 중복성을 제공하고 데이터 가용성을 높인다.
 
 ````mermaid
-graph TD
-    P[Primary Node] --> S1[Secondary Node 1]
-    P --> S2[Secondary Node 2]
-    P --> A[Arbiter]
+graph TB
+    Client[클라이언트 애플리케이션]
+    
+    subgraph "Replica Set"
+        Primary[Primary Node]
+        Secondary1[Secondary Node 1]
+        Secondary2[Secondary Node 2]
+        Arbiter[Arbiter]
+    end
+    
+    Client --> Primary
+    Client --> Secondary1
+    Client --> Secondary2
+    
+    Primary ==> Secondary1
+    Primary ==> Secondary2
+    
+    Primary -.-o Arbiter
+    Secondary1 -.-o Arbiter
+    Secondary2 -.-o Arbiter
+
+    style Client fill:#4a4a4a,stroke:#333,color:#fff
+    style Primary fill:#FF6B6B,stroke:#333,color:#fff,stroke-width:2px
+    style Secondary1 fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
+    style Secondary2 fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
+    style Arbiter fill:#9B59B6,stroke:#333,color:#fff,stroke-width:2px
 ````
 #### 구성요소
 * Primary Node: 모든 쓰기 작업을 처리하는 주 노드
@@ -72,29 +94,38 @@ graph TD
 ### Sharding: 수평 확장성
 MongoDB에서 대용량 데이터베이스를 수평 확장하기 위한 기술로, 데이터를 여러 서버에 분산 저장하여 처리 성능을 높이는 방법입니다. 이는 특히 데이터의 크기나 처리량이 커짐에 따라 성능 병목을 방지하는 데 매우 유용합니다.
 ````mermaid
-graph TD
-    C[Config Servers] --> R[Router mongos]
-    R --> S1[Shard 1]
-    R --> S2[Shard 2]
-    R --> S3[Shard 3]
+graph TB
+    Client[클라이언트 애플리케이션]
     
-    subgraph "Shard 1"
-    S1 --> R1P[Replica Set Primary]
-    S1 --> R1S1[Replica Set Secondary]
-    S1 --> R1S2[Replica Set Secondary]
+    subgraph "라우터 계층"
+        Router1[Mongos Router 1]
+        Router2[Mongos Router 2]
     end
     
-    subgraph "Shard 2"
-    S2 --> R2P[Replica Set Primary]
-    S2 --> R2S1[Replica Set Secondary]
-    S2 --> R2S2[Replica Set Secondary]
+    subgraph "설정 계층"
+        Config[Config Servers<br/>ReplicaSet]
     end
     
-    subgraph "Shard 3"
-    S3 --> R3P[Replica Set Primary]
-    S3 --> R3S1[Replica Set Secondary]
-    S3 --> R3S2[Replica Set Secondary]
+    subgraph "데이터 계층"
+        Shard1[Shard 1]
+        Shard2[Shard 2]
+        Shard3[Shard 3]
     end
+
+    Client --> Router1 & Router2
+    
+    Router1 & Router2 --> Config
+    
+    Router1 --> Shard1 & Shard2 & Shard3
+    Router2 --> Shard1 & Shard2 & Shard3
+
+    style Client fill:#4a4a4a,stroke:#333,color:#fff
+    style Router1 fill:#FF6B6B,stroke:#333,color:#fff,stroke-width:2px
+    style Router2 fill:#FF6B6B,stroke:#333,color:#fff,stroke-width:2px
+    style Config fill:#9B59B6,stroke:#333,color:#fff,stroke-width:2px
+    style Shard1 fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
+    style Shard2 fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
+    style Shard3 fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
 ````
 #### 구성 요소
 * Shard
@@ -123,7 +154,43 @@ graph TD
 > * 고가용성 보장
 > * 확장성 확보
 > * 데이터 안정성 향상
+````mermaid
+graph TB
+    Client[클라이언트 애플리케이션]
+    Router[Mongos Router]
+    Config[Config Servers]
+    
+    subgraph "Shard 1"
+        Primary1[Shard1 Primary]
+        Secondary1A[Shard1 Secondary 1]
+        Secondary1B[Shard1 Secondary 2]
+    end
+    
+    subgraph "Shard 2"
+        Primary2[Shard2 Primary]
+        Secondary2A[Shard2 Secondary 1]
+        Secondary2B[Shard2 Secondary 2]
+    end
 
+    Client --> Router
+    Router --> Config
+    
+    Router --> Primary1
+    Router --> Primary2
+    
+    Primary1 --> Secondary1A & Secondary1B
+    Primary2 --> Secondary2A & Secondary2B
+
+    style Client fill:#4a4a4a,stroke:#333,color:#fff
+    style Router fill:#FF6B6B,stroke:#333,color:#fff,stroke-width:2px
+    style Config fill:#9B59B6,stroke:#333,color:#fff,stroke-width:2px
+    style Primary1 fill:#FF8C42,stroke:#333,color:#fff,stroke-width:2px
+    style Primary2 fill:#FF8C42,stroke:#333,color:#fff,stroke-width:2px
+    style Secondary1A fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
+    style Secondary1B fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
+    style Secondary2A fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
+    style Secondary2B fill:#4ECDC4,stroke:#333,color:#fff,stroke-width:2px
+````
 ***
 
 ## 다중 스토리지 엔진 지원
