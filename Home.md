@@ -28,6 +28,8 @@
   * [Linux Command](https://github.com/low-hill/Knowledge/wiki/Linux-Command) / [Vim 단축키](https://github.com/low-hill/Knowledge/wiki/Vim-%EB%8B%A8%EC%B6%95%ED%82%A4)
 * [Tomcat performance tuning](https://github.com/low-hill/Knowledge/wiki/Tomcat-performance-tuning)
 * DB
+  * 모델링 패턴
+    * 계층 구조(트리) 모델링
   * RDB -> [MySql](https://github.com/low-hill/Knowledge/wiki/Mysql) / [MariaDB](https://github.com/low-hill/Knowledge/wiki/MariaDB)
   * NOSQL -> [MongoDB](https://github.com/low-hill/Knowledge/wiki/MongoDB) / [MongoDB 운영](https://github.com/low-hill/Knowledge/wiki/MongoDB-%EC%9A%B4%EC%98%81-%EA%B0%80%EC%9D%B4%EB%93%9C)
 * Cloud
