@@ -6,6 +6,7 @@
 
 * Architecture
   * [Event-Driven Architecture](https://github.com/low-hill/Knowledge/wiki/Event%E2%80%90Driven-Architecture)
+  * [Microservice Architecture]()
 
 * 암호학・보안
   * [해시함수의 정의, 특징, 활용예시](https://github.com/low-hill/Knowledge/wiki/%ED%95%B4%EC%8B%9C%ED%95%A8%EC%88%98%EC%9D%98-%EC%A0%95%EC%9D%98,-%ED%8A%B9%EC%A7%95,-%ED%99%9C%EC%9A%A9%EC%98%88%EC%8B%9C)
