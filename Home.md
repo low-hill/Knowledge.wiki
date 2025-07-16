@@ -39,7 +39,7 @@
 * [Mybatis](https://github.com/low-hill/Knowledge/wiki/mybatis)
 
 * Redis
-  * [Redis 메모리 줄이기 및 성능](https://github.com/low-hill/Knowledge/wiki/Redis) / [Redis caching problems](https://github.com/low-hill/Knowledge/wiki/Redis-cache-penetration,-cache-avalanche,-cache-breakdown)
+  * [데이터 타입과 모델링](https://github.com/low-hill/Knowledge/wiki/Redis-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%80%EC%9E%85%EA%B3%BC-%EB%AA%A8%EB%8D%B8%EB%A7%81)/ [Redis 메모리 줄이기 및 성능](https://github.com/low-hill/Knowledge/wiki/Redis) / [Redis caching problems](https://github.com/low-hill/Knowledge/wiki/Redis-cache-penetration,-cache-avalanche,-cache-breakdown)
 
 * Docker
   * [Docker 명령어](https://github.com/low-hill/Knowledge/wiki/Docker#docker-%EB%AA%85%EB%A0%B9%EC%96%B4) / [Docker Compose](https://github.com/low-hill/Knowledge/wiki/Docker#docker-compose) / [Docker 이미지 줄이는 방법](https://github.com/low-hill/Knowledge/wiki/Docker-image-99%25%EB%8A%94-%EB%B9%84%EB%B2%95)
