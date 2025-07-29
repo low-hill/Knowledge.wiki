@@ -12,7 +12,7 @@
   * [해시함수의 정의, 특징, 활용예시](https://github.com/low-hill/Knowledge/wiki/%ED%95%B4%EC%8B%9C%ED%95%A8%EC%88%98%EC%9D%98-%EC%A0%95%EC%9D%98,-%ED%8A%B9%EC%A7%95,-%ED%99%9C%EC%9A%A9%EC%98%88%EC%8B%9C)
 
 * design pattern
-  * [MSA Resiliency patterns](https://github.com/low-hill/Knowledge/wiki/Circuit-Breaker-Pattern)
+  * [MSA Resiliency patterns](https://github.com/low-hill/Knowledge/wiki/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%EC%9D%98-4%EA%B0%80%EC%A7%80-%EB%B3%B5%EC%9B%90%EB%A0%A5-%ED%8C%A8%ED%84%B4)
   * [Saga Pattern](https://github.com/low-hill/Knowledge/wiki/Saga-Pattern)
   * [Design Patterns](https://github.com/low-hill/Knowledge/wiki/Design-Patterns)
 
